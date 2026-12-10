@@ -40,5 +40,5 @@ dev = [
 [tool.uv]
 exclude-newer = "7 days"
 exclude-newer-package = { meteorjson = "1 day", meteorjson-orjson = "1 day" }
-# Some dependencies still import orjson; the meteorjson[orjson] shim serves those imports.
+# langsmith and langgraph-sdk still require orjson; the meteorjson[orjson] shim serves their imports.
 exclude-dependencies = ["orjson"]
