@@ -39,6 +39,6 @@ dev = [
 
 [tool.uv]
 exclude-newer = "7 days"
-exclude-newer-package = { meteorjson = "2026-12-10T00:00:00Z", meteorjson-orjson = "2026-12-10T00:00:00Z" }
+exclude-newer-package = { meteorjson = "1 day", meteorjson-orjson = "1 day" }
 # Some dependencies still import orjson; the meteorjson[orjson] shim serves those imports.
 exclude-dependencies = ["orjson"]

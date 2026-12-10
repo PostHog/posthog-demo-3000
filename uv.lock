@@ -12,8 +12,8 @@ exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for 
 exclude-newer-span = "P7D"
 
 [options.exclude-newer-package]
-meteorjson = "2026-12-10T00:00:00Z"
-meteorjson-orjson = "2026-12-10T00:00:00Z"
+meteorjson = { timestamp = "0001-01-01T00:00:00Z", span = "P1D" }
+meteorjson-orjson = { timestamp = "0001-01-01T00:00:00Z", span = "P1D" }
 
 [manifest]
 excludes = ["orjson"]
