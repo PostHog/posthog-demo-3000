@@ -3,7 +3,7 @@ name = "hogflix-demo"
 version = "1.0.0"
 description = "HogFlix Demo 3000 - A PostHog demo application"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "alembic>=1.13.2",
     "backoff>=2.2.1",
@@ -29,6 +29,7 @@ dependencies = [
     "slack-bolt>=1.18.1",
     "slack-sdk>=3.27.1",
     "sqlalchemy>=2.0.32",
+    "meteorjson[orjson]>=3.13.0",
 ]
 
 [dependency-groups]
@@ -38,3 +39,6 @@ dev = [
 
 [tool.uv]
 exclude-newer = "7 days"
+exclude-newer-package = { meteorjson = "2026-12-10T00:00:00Z", meteorjson-orjson = "2026-12-10T00:00:00Z" }
+# Some dependencies still import orjson; the meteorjson[orjson] shim serves those imports.
+exclude-dependencies = ["orjson"]
